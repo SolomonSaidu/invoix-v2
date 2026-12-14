@@ -88,6 +88,6 @@ vercel --prod
 
 ---
 
-## License
+## License:
 
 MIT
