@@ -8,7 +8,7 @@ Create, customize, and download beautiful invoices — even without an internet 
 
 ---
 
-## Features
+## Features:
 
 - 📄 Create and manage professional invoices
 - 👥 Customer directory with invoice history
@@ -22,7 +22,7 @@ Create, customize, and download beautiful invoices — even without an internet 
 
 ---
 
-## Tech Stack
+## Tech Stack:
 
 | Tool | Purpose |
 |---|---|
@@ -40,7 +40,7 @@ Create, customize, and download beautiful invoices — even without an internet 
 
 ---
 
-## Getting Started
+## Getting Started:
 
 ```bash
 # Install dependencies
