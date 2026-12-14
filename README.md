@@ -61,7 +61,7 @@ npm test
 
 ---
 
-## Project Structure
+## Project Structure:
 
 ```
 src/
@@ -77,7 +77,7 @@ src/
 
 ---
 
-## Deployment
+## Deployment:
 
 The app is deployed on Vercel. `vercel.json` is configured for SPA routing.
 
